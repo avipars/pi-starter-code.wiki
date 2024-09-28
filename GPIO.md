@@ -1,4 +1,3 @@
-## GPIO
 
 [Site with pinout info](https://pinout.xyz)
 
